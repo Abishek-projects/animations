@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+}
+
+/* LEFT SIDE */
+
+.login-section {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f5f5;
+}
+
+.login-container {
+    width: 70%;
+    max-width: 400px;
+}
+
+.login-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    cursor: pointer;
+}
+
+/* RIGHT SIDE */
+
+.monster-box {
+    width: 50%;
+    background: orange;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.eye {
+    width: 200px;
+    height: 200px;
+    background: white;
+    border-radius: 50%;
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.iris {
+    width: 100px;
+    height: 100px;
+
+    background: radial-gradient(
+        circle,
+        #ffdd55 0%,
+        #e6a800 50%,
+        #996600 100%
+    );
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: transform 0.1s ease;
+}
+
+.pupil {
+    width: 40px;
+    height: 40px;
+
+    background: black;
+    border-radius: 50%;
+}
+
+.pupil::after {
+    content: "";
+
+    width: 12px;
+    height: 12px;
+
+    background: white;
+    border-radius: 50%;
+
+    position: absolute;
+    margin-top: 8px;
+    margin-left: 8px;
+}
